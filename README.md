@@ -14,7 +14,7 @@ A character selection interface and calculator web application with a SpongeBob 
 
 
 🌐 Live Demo
-Bikini Bottom Calculator Live Demo
+bikini-bottom-calc.netlify.app
 
 
 
