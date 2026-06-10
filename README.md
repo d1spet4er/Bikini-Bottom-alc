@@ -12,21 +12,18 @@ A character selection interface and calculator web application with a SpongeBob 
 - 📱 **Responsive layout** — adapts to different screen sizes
 
 
-
 🌐 Live Demo
 https://bikini-bottom-calc.netlify.app/
 
 
 
-
 🛠 Tech Stack
+
 Vue 3 (Composition API)
 
 CSS3 (custom theming)
 
 Vite
-
-
 
 
 📁 Project Structure
@@ -36,6 +33,7 @@ src/
   App.vue              — main application entry
   assets/              — styles and theme assets
 ```
+
 ## 🚀 Getting Started
 
 ```bash
